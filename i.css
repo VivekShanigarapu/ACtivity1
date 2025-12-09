@@ -1,0 +1,27 @@
+div{
+     color: red;
+     background-color: beige;
+     border: 5px solid burlywood;
+padding-left: 5%;
+padding-bottom: 5%;
+padding-right: 5%;
+padding-top: 5%;
+}
+h1{
+    color: red;
+    background-color: rgb(205, 255, 225);
+border: 5px double black;
+padding-left: 5%;
+padding-top: 5%;
+padding-right: 5%;
+padding-bottom: 5%;
+margin-top: 50px;
+}
+h5{
+    color: black;
+    background-color: red;
+}
+span{
+    color: aquamarine;
+    background-color: rgb(3, 2, 0);
+}
